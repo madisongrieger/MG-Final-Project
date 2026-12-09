@@ -16,7 +16,6 @@ def for_for_all(some_list):
   for i in some_list:
     if (i < 6) == False:
       result = False
-    else:
   return result
 def for_for_some(some_list):
   """
