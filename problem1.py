@@ -12,8 +12,9 @@ def for_for_all(some_list):
   >>> for_for_all([2, 4, 5, 1])
   True
   """
+  result = True
   for i in some_list:
-    if i < 6:
-      return True
+    if i < 6 == False:
+      result = False
     else:
-      return False
+      return result
