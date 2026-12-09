@@ -14,10 +14,10 @@ def for_for_all(some_list):
   """
   result = True
   for i in some_list:
-    if i < 6 == False:
+    if (i < 6) == False:
       result = False
     else:
-      return result
+  return result
 def for_for_some(some_list):
   """
   list -> boolean
