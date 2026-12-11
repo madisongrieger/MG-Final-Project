@@ -61,6 +61,13 @@ def word_guessed():
     letter -> boolean
     Returns True if the player has successfully guessed the word,
     and False otherwise.
+
+    >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
+    >>> words_guessed()
+    True
+    >>> letters_guessed = ['e', 'l', 'q', 't', 'r', 'p', 'n']
+    >>> words_guessed()
+    False
     '''
     global secret_word
     global letters_guessed
