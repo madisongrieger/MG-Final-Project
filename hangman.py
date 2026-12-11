@@ -58,6 +58,7 @@ letters_guessed = []
 # From part 3b:
 def word_guessed():
     '''
+    letter -> boolean
     Returns True if the player has successfully guessed the word,
     and False otherwise.
     '''
