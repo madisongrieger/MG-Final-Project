@@ -63,18 +63,18 @@ def word_guessed():
     and False otherwise.
 
     >>> letters_guessed = ['a', 'l', 'm', 'c', 'e', 't', 'r', 'p', 'n']
-    >>> words_guessed()
+    >>> word_guessed()
     True
     >>> letters_guessed = ['e', 'l', 'q', 't', 'r', 'p', 'n']
-    >>> words_guessed()
+    >>> word_guessed()
     False
     '''
     global secret_word
     global letters_guessed
-
-    ####### YOUR CODE HERE ######
-    pass # This tells your code to skip this function; delete it when you
-         # start working on this function
+    for letter in secret_word:
+        if letter not in letters_guessed:
+            return False
+    return True        
 
 
 def print_guessed():
